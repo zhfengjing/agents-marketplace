@@ -1,0 +1,6 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 审查报告（在 reviews/ 目录中已有 .gitignore）
